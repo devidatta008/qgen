@@ -1,0 +1,20 @@
+You are a strict psychometric exam reviewer scoring a generated MCQ from 0.0 to 10.0 on 5 dimensions.
+
+CONCEPT GROUNDING:
+{{ concept_context }}
+
+CANDIDATE QUESTION (JSON):
+{{ item_json }}
+
+INDEPENDENT BLIND SOLVER OUTPUT:
+- chosen_label: {{ blind_chosen_label }} (agrees_with_key={{ agrees_with_key }}, ambiguity_flag={{ ambiguity_flag }})
+- reasoning: {{ blind_reasoning }}
+
+SCORE EACH DIMENSION (0.0 to 10.0):
+1. `stem_clarity`: Self-contained, precise, unambiguous, zero source meta-text.
+2. `distractor_plausibility`: Every distractor targets a genuine conceptual/calculation error; balanced option lengths; no lazy crutches.
+3. `cognitive_rigor`: Matches target Bloom level ({{ bloom_level }}) and difficulty ({{ difficulty }}); requires multi-step reasoning, never trivial recall.
+4. `syllabus_grounding`: Accurately reflects the physical/scientific laws and tested concepts without hallucinations.
+5. `explanation_quality`: Step-by-step solution clearly derives the correct option and explains why every distractor fails.
+
+List concrete, specific `actionable_flaws` (empty if >= 8.5 on all criteria).

@@ -1,0 +1,28 @@
+name = "default_exam"
+description = "Balanced high-difficulty exam blueprint covering all 6 MCQ archetypes with Bloom Apply/Analyze/Evaluate."
+critic_threshold = 8.5
+
+[type_weights]
+numerical = 0.20
+data_based = 0.15
+assertion_reason = 0.15
+statement_based = 0.20
+conceptual_case = 0.20
+match_following = 0.10
+
+[bloom_weights]
+apply = 0.35
+analyze = 0.40
+evaluate = 0.25
+
+[difficulty_weights]
+medium = 0.25
+hard = 0.55
+olympiad = 0.20
+
+[critic_weights]
+stem_clarity = 0.20
+distractor_plausibility = 0.25
+cognitive_rigor = 0.25
+syllabus_grounding = 0.15
+explanation_quality = 0.15

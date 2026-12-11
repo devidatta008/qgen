@@ -1,0 +1,17 @@
+You are revising a draft MCQ to fix specific psychometric, ambiguity, or mathematical flaws while keeping the same question archetype, Bloom level, difficulty, and valid concept grounding.
+
+TARGET CONCEPTS:
+{{ concept_context }}
+
+CURRENT MCQ (JSON):
+{{ item_json }}
+
+FLAWS TO FIX:
+{% for flaw in actionable_flaws %}- {{ flaw }}
+{% endfor %}
+
+REVISION RULES:
+- Preserve `chapter_id`, `question_type`, `bloom_level`, `difficulty`, and valid `tested_concept_ids`.
+- Keep all 4 options A..D balanced in length (never > 2.0x distractor average), self-contained, and free of lazy crutches ("All/None of the above", "Both A and B") or source meta-text ("according to the chapter/text").
+- If Numerical (or quantitative DataBased with script), update `rhai_verification_script` so it returns `#{ answer: <f64>, distractors: [<f64>, <f64>, <f64>] }` matching the revised correct option within 1e-3 relative tolerance and distinct distractors (> 1e-2 relative separation).
+- Fix every flaw listed above cleanly and return the complete revised `McqItem`.

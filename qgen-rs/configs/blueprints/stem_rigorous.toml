@@ -1,0 +1,28 @@
+name = "stem_rigorous"
+description = "Heavy numerical, quantitative table interpretation, and causal Assertion-Reason STEM blueprint."
+critic_threshold = 8.5
+
+[type_weights]
+numerical = 0.35
+data_based = 0.25
+assertion_reason = 0.20
+statement_based = 0.10
+conceptual_case = 0.05
+match_following = 0.05
+
+[bloom_weights]
+apply = 0.30
+analyze = 0.45
+evaluate = 0.25
+
+[difficulty_weights]
+medium = 0.15
+hard = 0.55
+olympiad = 0.30
+
+[critic_weights]
+stem_clarity = 0.20
+distractor_plausibility = 0.25
+cognitive_rigor = 0.25
+syllabus_grounding = 0.15
+explanation_quality = 0.15

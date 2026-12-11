@@ -1,0 +1,15 @@
+Generate ONE exam-grade ASSERTION-REASON multiple-choice question.
+
+{{ shared_rules }}
+
+ARCHETYPE RULES (AssertionReason):
+- Set `question_type` = "AssertionReason" and `payload.kind` = "assertion_reason".
+- Populate `payload.assertion` and `payload.reason` testing causal mechanism vs necessary/sufficient conditions.
+- Use the standard 4-choice options for A–D:
+  - A: "Both Assertion (A) and Reason (R) are true, and R is the correct explanation of A."
+  - B: "Both Assertion (A) and Reason (R) are true, but R is NOT the correct explanation of A."
+  - C: "Assertion (A) is true, but Reason (R) is false."
+  - D: "Assertion (A) is false, but Reason (R) is true."
+- Ensure your target answer is unambiguously justified in `detailed_explanation` (explain both truth values AND causal link sufficiency).
+
+{{ slot_context }}

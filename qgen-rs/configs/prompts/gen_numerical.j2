@@ -1,0 +1,13 @@
+Generate ONE exam-grade NUMERICAL multiple-choice question.
+
+{{ shared_rules }}
+
+ARCHETYPE RULES (Numerical):
+- Set `question_type` = "Numerical" and `payload.kind` = "numerical".
+- Populate `payload.given_data` (explicit numerical inputs with units), `payload.expected_unit`, and `payload.rhai_verification_script`.
+- Write `rhai_verification_script` as pure Rhai (use floating-point literals like `2.0`, `8.314` to avoid integer division; only built-in arithmetic/`sqrt()`/`pow()`/`ln()`/`exp()`; NO IO/imports/`eval`).
+- The script MUST return a Rhai object map:
+  `#{ answer: <correct_number>, distractors: [<wrong_1>, <wrong_2>, <wrong_3>] }`
+- The correct option's numeric value must match `answer` within 0.1% (`1e-3` relative tolerance), and the 3 distractor options must match `distractors` (each derived from a real formula/unit/sign misconception) and differ pairwise by > 1%.
+
+{{ slot_context }}

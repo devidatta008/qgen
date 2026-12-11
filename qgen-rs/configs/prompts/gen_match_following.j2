@@ -1,0 +1,10 @@
+Generate ONE exam-grade MATCH-THE-FOLLOWING multiple-choice question.
+
+{{ shared_rules }}
+
+ARCHETYPE RULES (MatchFollowing):
+- Set `question_type` = "MatchFollowing" and `payload.kind` = "match_following".
+- Populate `payload.list_a` (4 entries: "1. ...", "2. ...", "3. ...", "4. ...") and `payload.list_b` (4 entries: "P. ...", "Q. ...", "R. ...", "S. ...") testing conceptual properties, governing laws, limiting behaviors, or mechanisms across concepts.
+- Options A–D must give 4 distinct permutation codes (e.g., "1-Q, 2-S, 3-P, 4-R") of equal length, where each distractor swaps conceptually confusable pairs and avoids trivial single-clue elimination.
+
+{{ slot_context }}

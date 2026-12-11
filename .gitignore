@@ -1,0 +1,18 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases & journals
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Build artifacts & generated exports
+target/
+output/
+*.pdf
+
+# OS & editor files
+.DS_Store

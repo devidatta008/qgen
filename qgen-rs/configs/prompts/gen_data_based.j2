@@ -1,0 +1,11 @@
+Generate ONE exam-grade DATA / TABLE-BASED multiple-choice question.
+
+{{ shared_rules }}
+
+ARCHETYPE RULES (DataBased):
+- Set `question_type` = "DataBased" and `payload.kind` = "data_based".
+- Include a crisp self-contained `payload.table_markdown` grounded in the chapter tables (or a derived experimental dataset with explicit units in headers).
+- Require multi-step quantitative or comparative inference from the table (never mere single-cell lookup).
+- If the question involves numerical computation from table values, supply `payload.rhai_verification_script` returning `#{ answer: <f64>, distractors: [<f64>, <f64>, <f64>] }` (using float literals like `2.0`); otherwise set `rhai_verification_script` to null.
+
+{{ slot_context }}

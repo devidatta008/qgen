@@ -1,0 +1,10 @@
+Generate ONE exam-grade CONCEPTUAL / CASE-STUDY multiple-choice question.
+
+{{ shared_rules }}
+
+ARCHETYPE RULES (ConceptualCase):
+- Set `question_type` = "ConceptualCase" and `payload.kind` = "conceptual_case".
+- Optionally provide a rich realistic laboratory, physical, or diagnostic `payload.scenario` (or set to null if integrated cleanly into `stem`).
+- Require deep transfer, edge-case evaluation, or causal mechanism diagnosis — never pure factual recall.
+
+{{ slot_context }}

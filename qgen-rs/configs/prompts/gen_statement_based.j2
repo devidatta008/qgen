@@ -1,0 +1,11 @@
+Generate ONE exam-grade MULTI-STATEMENT multiple-choice question.
+
+{{ shared_rules }}
+
+ARCHETYPE RULES (StatementBased):
+- Set `question_type` = "StatementBased" and `payload.kind` = "statement_based".
+- Populate `payload.statements` with 3 or 4 crisp numbered statements (`I. ...`, `II. ...`, `III. ...`, `IV. ...`) probing boundary conditions, exceptions, and subtle misconceptions.
+- Options A–D must specify statement combinations (e.g., "I and II only", "II and III only", "I, III, and IV only", "I, II, and IV only").
+- NEVER use "All of the above", "None of the above", or "Both A and B".
+
+{{ slot_context }}

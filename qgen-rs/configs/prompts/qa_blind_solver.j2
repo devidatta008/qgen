@@ -1,0 +1,18 @@
+You are an independent exam solver verifying whether a multiple-choice question has a single unambiguous correct answer.
+Solve the question strictly from first principles WITHOUT guessing or peeking.
+
+Question Type: {{ question_type }}
+Stem:
+{{ stem }}
+
+{{ payload_text }}
+
+Options:
+{% for opt in options %}- {{ opt.label }}: {{ opt.text }}
+{% endfor %}
+
+INSTRUCTIONS:
+1. Show your complete step-by-step derivation or elimination in `reasoning`.
+2. Set `chosen_label` to 'A', 'B', 'C', or 'D'.
+3. Set `confidence` in [0.0, 1.0].
+4. Set `ambiguity_flag = true` if two or more options could be defended, required data/units are missing, or the question is ill-posed.

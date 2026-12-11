@@ -1,0 +1,15 @@
+# Secrets & environment files (never commit API keys)
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases & journals
+*.db
+*.db-wal
+*.db-shm
+
+# Build & generated exports
+/target/
+/output/
+*.sqlite
+.DS_Store
